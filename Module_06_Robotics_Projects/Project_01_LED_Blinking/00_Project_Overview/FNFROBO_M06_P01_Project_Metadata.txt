@@ -1,0 +1,141 @@
+PROJECT METADATA
+FNF ROBO — BEGINNER ROBOTICS COURSE
+
+========================================
+1. BASIC INFORMATION
+========================================
+
+Project ID          : FNFROBO_M06_P01
+Project Name        : LED Blinking with Arduino
+Project Number      : 01
+Module Number       : 06
+Module Name         : Robotics Projects
+Course Name         : Beginner Robotics Course
+Brand               : FNF ROBO
+Tagline             : BUILD. CODE. CREATE.
+
+========================================
+2. PROJECT CLASSIFICATION
+========================================
+
+Category            : Electronics & Programming
+Subcategory         : Digital Output Control
+Difficulty Level    : Beginner
+Learning Level      : Foundation
+Project Type        : Hardware + Software
+Project Mode        : Simulation + Physical Hardware
+
+========================================
+3. TECHNICAL INFORMATION
+========================================
+
+Controller Board    : Arduino Uno R3
+Microcontroller     : ATmega328P
+Programming Language: C/C++
+IDE                 : Arduino IDE
+Output Device       : LED
+GPIO Pin            : Digital Pin 13
+Communication       : USB Serial (for programming)
+Operating Voltage   : 5V Logic
+Power Source        : USB Power
+
+========================================
+4. COMPONENT INFORMATION
+========================================
+
+1. Arduino Uno R3      : 1 Piece
+2. LED                 : 1 Piece
+3. 220 Ohm Resistor    : 1 Piece
+4. Breadboard          : 1 Piece
+5. Jumper Wires        : Required
+6. USB Cable           : 1 Piece
+
+========================================
+5. SOFTWARE & TOOLS
+========================================
+
+Primary IDE          : Arduino IDE
+Simulation Platform  : Wokwi
+Alternative Platform : Tinkercad Circuits
+Source File          : FNFROBO_M06_P01_LED_Blinking.ino
+Circuit File         : To Be Added
+Simulation Link      : To Be Added
+
+========================================
+6. LEARNING INFORMATION
+========================================
+
+Main Concepts:
+- Digital Output
+- GPIO
+- LED Polarity
+- Current Limiting Resistor
+- pinMode()
+- digitalWrite()
+- HIGH and LOW
+- setup() and loop()
+- delay()
+
+Prerequisites:
+- Basic Computer Operation
+- Basic Electronics Introduction
+- Module 00: Simulation Fundamentals
+- Module 02: Electronics Basics
+- Module 03: Arduino Programming
+
+========================================
+7. PROJECT DELIVERABLES
+========================================
+
+[ ] Project Overview
+[ ] Learning Objectives
+[ ] Research and Theory
+[ ] Components and Datasheets
+[ ] Circuit Diagram
+[ ] Simulation Files
+[ ] Tested Source Code
+[ ] Hardware Build
+[ ] Testing Report
+[ ] Video Lessons
+[ ] Project Manual
+[ ] Student Resources
+[ ] Assignments and Quiz
+[ ] Final Approval
+
+========================================
+8. VERSION CONTROL
+========================================
+
+Project Version     : v1.0
+Document Version    : v1.0
+Code Version        : v0.1
+Status              : IN_PROGRESS
+Created By          : FNF ROBO
+Last Updated        : 11 December 2026
+Approved By         : Pending
+Approval Date       : Pending
+
+========================================
+9. QUALITY CONTROL
+========================================
+
+Simulation Tested   : Pending
+Hardware Tested     : Pending
+Code Verified       : Pending
+Documentation      : In Progress
+Video Reviewed      : Pending
+Final Approval      : Pending
+
+========================================
+10. NOTES
+========================================
+
+This is the first practical project of the
+FNF ROBO Beginner Robotics Course.
+
+The project introduces students to basic
+microcontroller-based hardware control.
+
+All circuit connections, source code,
+simulation results, and physical hardware
+must be verified before final course approval.
